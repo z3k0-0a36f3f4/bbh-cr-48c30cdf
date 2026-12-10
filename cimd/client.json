@@ -1,0 +1,1 @@
+{"client_id":"https://raw.githubusercontent.com/z3k0-0a36f3f4/bbh-cr-48c30cdf/main/cimd/client.json","client_name":"BBHCIMD","redirect_uris":["https://raw.githubusercontent.com/z3k0-0a36f3f4/bbh-cr-48c30cdf/main/cimd/callback"],"grant_types":["authorization_code"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"openid profile email mcp"}
